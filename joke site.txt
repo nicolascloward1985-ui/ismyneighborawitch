@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>World’s Worst Website</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Comic Sans MS", cursive, sans-serif;
+      background: radial-gradient(circle, hotpink, orange);
+      color: white;
+      text-align: center;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      animation: spin 10s linear infinite;
+    }
+
+    h1 {
+      font-size: 3rem;
+      text-shadow: 3px 3px 0 black;
+      margin-bottom: 1rem;
+    }
+
+    p {
+      font-size: 1.5rem;
+      max-width: 600px;
+    }
+
+    button {
+      background: yellow;
+      border: 4px dashed red;
+      padding: 1rem 2rem;
+      font-size: 1.2rem;
+      cursor: pointer;
+      margin-top: 2rem;
+      animation: pulse 1s infinite;
+    }
+
+    @keyframes spin {
+      from { background-position: 0 0; }
+      to { background-position: 1000px 0; }
+    }
+
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+    }
+  </style>
+</head>
+<body>
+  <h1>Welcome to My Totally Serious Website</h1>
+  <p>
+    Congratulations! You’ve found the internet’s least useful website. 
+    Stay as long as you like, but nothing productive will ever happen here.
+  </p>
+  <button onclick="alert('You have been bamboozled! 🎉')">Click Me!</button>
+</body>
+</html>
